@@ -18,8 +18,18 @@ public class Produto {
 
     }
 
+    public void detalhes() {
+        System.out.println("Nome do produto: " + nome + " preco " + preco + " categoria " + categoria);
+    }
 
+    public double aplicarDesconto(double valorDesconto){
+        double valorComDesconto = this.preco - valorDesconto;
+        System.out.println("Valor com desconto: " + valorComDesconto);
+        return valorComDesconto;
     }
 
 
-}
+  }
+
+
+

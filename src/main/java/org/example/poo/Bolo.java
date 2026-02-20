@@ -51,15 +51,21 @@ public class Bolo {
         this.tamanho = tamanho;
         this.cor = cor;
     }
+    //Novo construtor:
+    public Bolo(String sabor, String cor) {
+        this.sabor = sabor;
+        this.cor = cor;
+    }
     // abaixo é um metodo, pois temos um tipo (String aqui), diferente do construtor
     // public String detalhesBolo() {}
     // void nao retorna valor:
 
     //metodo da classe:
-     public void detalhesBolo (String sabor, int tamanho, String cor) {
+     public void detalhesBoloLaranja (String sabor, int tamanho, String cor) {
          System.out.println("Criando bolo de " + sabor + ", no tamanho " + tamanho + " e na cor " + cor);
-
      }
-
+     public void detalhesBoloChocolate (String sabor, String cor) {
+         System.out.println("Criando bolo de " + sabor + " na cor " + cor);
+     }
 
 }

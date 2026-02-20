@@ -4,7 +4,9 @@ public class MaquinaDeBolo {
     public static void main(String[] args) {
 
         Bolo boloDeLaranja = new Bolo("Laranja", 20, "Creme");
-        System.out.println(boloDeLaranja);
+        Bolo boloDeChocolate = new Bolo("Chocolate", "Preto" );
+        boloDeLaranja.detalhesBoloLaranja("Laranja", 20, "Creme");
+        boloDeLaranja.detalhesBoloChocolate("Chocolate",  "Preto");
     }
 
 }
